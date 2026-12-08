@@ -1,0 +1,6 @@
+{
+  "name": "MISTREDA RUNS",
+  "description": "A cinematic 3D ancient jungle temple endless runner featuring Mistreda fleeing a pursuing zombie while collecting golden coins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

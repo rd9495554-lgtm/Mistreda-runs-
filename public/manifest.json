@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "MISTREDA RUNS",
+  "short_name": "MistredaRuns",
+  "description": "A cinematic 3D ancient jungle temple endless runner featuring Mistreda fleeing a pursuing zombie while collecting golden coins.",
+  "theme_color": "#0d2b24",
+  "background_color": "#0b1f1a",
+  "display": "fullscreen",
+  "orientation": "portrait-primary",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

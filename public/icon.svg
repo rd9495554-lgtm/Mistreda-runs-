@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d2b24" />
+      <stop offset="60%" stop-color="#174536" />
+      <stop offset="100%" stop-color="#2c1d11" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe875" />
+      <stop offset="50%" stop-color="#f5b82e" />
+      <stop offset="100%" stop-color="#b87308" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)" />
+  <circle cx="256" cy="240" r="168" fill="none" stroke="url(#gold)" stroke-width="18" />
+  <circle cx="256" cy="240" r="142" fill="#102720" stroke="#f5b82e" stroke-width="4" opacity="0.9" />
+  <!-- Temple Arch Silhouette -->
+  <path d="M138 332 L158 175 L354 175 L374 332 Z" fill="#1e4234" />
+  <path d="M180 140 L332 140 L346 175 L166 175 Z" fill="#2c5d49" />
+  <!-- Runner Emblem with Red/White Striped Torso & Blue Legs -->
+  <circle cx="262" cy="184" r="24" fill="#c98a63" />
+  <path d="M242 174 C242 158 282 158 282 174 C272 167 252 167 242 174 Z" fill="#16161a" />
+  <rect x="234" y="210" width="54" height="54" rx="10" fill="#f6f7fa" />
+  <rect x="234" y="214" width="54" height="10" fill="#e12536" />
+  <rect x="234" y="232" width="54" height="10" fill="#e12536" />
+  <rect x="234" y="250" width="54" height="10" fill="#e12536" />
+  <path d="M238 264 L256 264 L236 322 L218 318 Z" fill="#1b3fd8" />
+  <path d="M262 264 L284 264 L306 314 L288 322 Z" fill="#1b3fd8" />
+  <!-- Golden Coin Accent -->
+  <circle cx="348" cy="196" r="26" fill="url(#gold)" stroke="#fff3b0" stroke-width="4" />
+  <text x="256" y="428" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="44" letter-spacing="4" fill="#ffd966">MISTREDA</text>
+</svg>
